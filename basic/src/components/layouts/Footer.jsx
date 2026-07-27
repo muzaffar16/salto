@@ -91,7 +91,7 @@ const Footer = () => {
                 <Link to="/">
                 Powered by:
                   <span>
-                   Muzaffar Ali | Sahir Hasan | Fakhurddin
+                   Muzaffar Ali | Sahir Hasan | Fakhurddin | Abdul Tawab
                   </span>
                
                 </Link>
